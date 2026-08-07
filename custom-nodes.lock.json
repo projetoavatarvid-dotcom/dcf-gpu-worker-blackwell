@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source": "Audited working ComfyUI-Blackwell environment",
+  "custom_nodes": [
+    {
+      "name": "ComfyUI-BFSNodes",
+      "repo": "https://github.com/alisson-anjos/ComfyUI-BFSNodes.git",
+      "commit": "f03f012fce5ee6694205daa8ffa7d9f1a2c3fd2c"
+    },
+    {
+      "name": "ComfyUI-KJNodes",
+      "repo": "https://github.com/kijai/ComfyUI-KJNodes.git",
+      "commit": "ab8f90f02ad6ec3a4900b1b4df9c03cded7b4690"
+    },
+    {
+      "name": "ComfyUI-LTXVideo",
+      "repo": "https://github.com/Lightricks/ComfyUI-LTXVideo.git",
+      "commit": "3b9c5cde4700917074823d45e25401d81049f8fc"
+    },
+    {
+      "name": "ComfyUI-Licon-MSR",
+      "repo": "https://github.com/liconstudio/ComfyUI-Licon-MSR.git",
+      "commit": "94a52bfec735ff6f802c480f7fe8fdac1d279a7f"
+    },
+    {
+      "name": "ComfyUI-Ollama-Describer",
+      "repo": "https://github.com/alisson-anjos/ComfyUI-Ollama-Describer.git",
+      "commit": "43e9c128ce31b83194d6f8ba87dbc1dd158bd59d"
+    },
+    {
+      "name": "ComfyUI-PromptRelay",
+      "repo": "https://github.com/kijai/ComfyUI-PromptRelay.git",
+      "commit": "ca5d4e3edb6abd9c2a4c68a3a6798eec1980f450"
+    },
+    {
+      "name": "ComfyUI-VideoHelperSuite",
+      "repo": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git",
+      "commit": "4ee72c065db22c9d96c2427954dc69e7b908444b"
+    },
+    {
+      "name": "WhatDreamsCost-ComfyUI",
+      "repo": "https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI.git",
+      "commit": "a3c809c8b593a74c2ddcd6c1f83ad85ebebe3c64"
+    },
+    {
+      "name": "comfyui-manager",
+      "repo": "https://github.com/Comfy-Org/ComfyUI-Manager.git",
+      "commit": "d47c9346190397e1c316bc5a82155faaf9f5d700"
+    },
+    {
+      "name": "rgthree-comfy",
+      "repo": "https://github.com/rgthree/rgthree-comfy.git",
+      "commit": "6b76ee6f2c5a007710b5a16f97c94330d6ecc871"
+    }
+  ]
+}
