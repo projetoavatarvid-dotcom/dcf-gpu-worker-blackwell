@@ -2,29 +2,12 @@
   "schema_version": "1.0",
   "worker": {
     "name": "DCF GPU Worker Blackwell",
-    "version": "1.0.0",
-    "registry_image": "ghcr.io/projetoavatarvid-dotcom/dcf-gpu-worker-blackwell:v1.0.0",
-    "architecture": "linux/amd64",
-    "comfy_port": 8188,
+    "version": "1.0.1",
+    "registry_image": "ghcr.io/projetoavatarvid-dotcom/dcf-gpu-worker-blackwell:v1.0.1",
+    "comfy_public_port": 8188,
+    "comfy_internal_port": 8189,
+    "jupyter_port": 8888,
     "workspace": "/workspace",
-    "comfy_root": "/workspace/projects/ComfyUI-Blackwell",
-    "models_root": "/workspace/models",
-    "jobs_root": "/workspace/jobs",
-    "telemetry_root": "/workspace/_dcf_gpu_telemetry"
-  },
-  "audited_reference": {
-    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
-    "driver": "580.159.04",
-    "compute_capability": "12.0",
-    "vram_gib": 31.37,
-    "python": "3.12.3",
-    "torch": "2.13.0+cu130",
-    "torch_cuda": "13.0",
-    "cudnn_runtime_observed": 92000,
-    "triton": "3.7.1",
-    "comfy_kitchen": "0.2.26",
-    "sageattention": null,
-    "xformers": null,
-    "comfyui_commit": "6f7cd7fceaaf60d2669b554936394a7412c6fde5"
+    "telemetry_mode": "continuous + automatic per ComfyUI prompt"
   }
 }
