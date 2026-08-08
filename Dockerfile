@@ -9,6 +9,7 @@ ENV PYTHONUNBUFFERED=1 \
     DCF_COMFY_PORT=8188 \
     DCF_COMFY_INTERNAL_PORT=8189 \
     DCF_JUPYTER_PORT=8888 \
+    DCF_JUPYTER_INTERNAL_PORT=8890 \
     DCF_TELEMETRY_ROOT=/workspace/_dcf_gpu_telemetry \
     DCF_START_MODE=auto \
     NVIDIA_VISIBLE_DEVICES=all \
@@ -30,7 +31,7 @@ RUN python -m pip install --upgrade pip setuptools wheel \
     && python -m pip install \
          --extra-index-url https://download.pytorch.org/whl/cu130 \
          -r /opt/dcf/requirements-blackwell.lock.txt \
-    && python -m pip install "jupyterlab==4.6.2"
+    && python -m pip install "jupyterlab==4.6.2" "jupyter_server_terminals==0.5.4" "terminado>=0.18,<1"
 
 COPY dcf-gpu-entrypoint.sh /usr/local/bin/dcf-gpu-entrypoint
 COPY dcf-comfy-start.sh /usr/local/bin/dcf-comfy-start
@@ -55,13 +56,15 @@ RUN chmod +x \
       /usr/local/bin/dcf-runtime-audit
 
 RUN python - <<'PY'
-import torch, triton
+import torch, triton, jupyter_server_terminals, terminado
 assert torch.__version__.startswith("2.13.0")
 assert torch.version.cuda == "13.0"
 assert triton.__version__ == "3.7.1"
 print("torch:", torch.__version__)
 print("torch cuda:", torch.version.cuda)
 print("triton:", triton.__version__)
+print("jupyter_server_terminals:", jupyter_server_terminals.__version__)
+print("terminado:", terminado.__version__)
 PY
 
 WORKDIR /workspace

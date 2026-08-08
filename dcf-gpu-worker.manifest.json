@@ -2,12 +2,20 @@
   "schema_version": "1.0",
   "worker": {
     "name": "DCF GPU Worker Blackwell",
-    "version": "1.0.1",
-    "registry_image": "ghcr.io/projetoavatarvid-dotcom/dcf-gpu-worker-blackwell:v1.0.1",
+    "version": "1.0.2",
+    "registry_image": "ghcr.io/projetoavatarvid-dotcom/dcf-gpu-worker-blackwell:v1.0.2",
     "comfy_public_port": 8188,
     "comfy_internal_port": 8189,
-    "jupyter_port": 8888,
+    "jupyter_public_port": 8888,
+    "jupyter_internal_port": 8890,
     "workspace": "/workspace",
     "telemetry_mode": "continuous + automatic per ComfyUI prompt"
-  }
+  },
+  "fixes": [
+    "ComfyUI root served through nginx without external redirect",
+    "JupyterLab behind nginx with websocket proxy",
+    "Jupyter terminals explicitly enabled",
+    "READY only after internal and proxied services pass checks",
+    "service logs mirrored to container stdout and persistent log files"
+  ]
 }
